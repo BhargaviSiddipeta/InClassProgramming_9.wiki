@@ -14,9 +14,13 @@ Create a new user,set a password.
 
 create a new collection (demoase here)so that the document we insert is stored under this collection
 
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/11.PNG)
+
 
 On mongoconnection.js change the URL of database accordingly.Follow this step on Insertdata.js and Searchdata.js as well.
 
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/11PNG.PNG)
 
 Also make changes to the database name and newly created collection wherever necessary.
 
