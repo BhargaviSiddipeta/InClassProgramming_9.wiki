@@ -7,7 +7,7 @@ Welcome to the InClassProgramming_9 wiki!
 Create a Mlab account through https://mlab.com. Mlab is fully managed cloud database service that hosts MongoDB databases.
 After successful registeration, the newly created database looks like:
 
-12 pic
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/12.PNG)
 
 Create a new user,set a password.
 
@@ -22,12 +22,19 @@ Also make changes to the database name and newly created collection wherever nec
 
 
 In Insertdata.js , add a new field mobile and its value to insert into the database
-14
+
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/14.PNG)
+
+
 In Searchdata.js, write a method which searches for a mobile number and displays all the respective details.
-13
+
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/13.PNG)
 
 
 To run the above application successfully, we must ensure that following modules are installed properly. Commands for the same are,
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/1.PNG)
 
