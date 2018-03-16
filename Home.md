@@ -1,6 +1,6 @@
 Welcome to the InClassProgramming_9 wiki!
 
-## Goal is to create a document to insert into and search data from a new collection in Mlab account.
+## Goal is to create a document and insert into database and search data from a newly created collection in Mlab account.
 
 ## Implementation
 
