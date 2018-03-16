@@ -51,6 +51,11 @@ Once done run both the insertdata.js and SearchData.js through node js command p
 
 
 
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/8.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/9.PNG)
+
 
 
 The inserted collection can also be seen on Mlab account as,
