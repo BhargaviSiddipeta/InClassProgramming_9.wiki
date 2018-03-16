@@ -29,8 +29,15 @@ In Searchdata.js, write a method which searches for a mobile number and displays
 
 To run the above application successfully, we must ensure that following modules are installed properly. Commands for the same are,
 
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/1.PNG)
 
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/2.PNG)
 
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/3.PNG)
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/4.PNG)
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/5.PNG)
 
 
 Once done run both the insertdata.js and SearchData.js through node js command prompt.
