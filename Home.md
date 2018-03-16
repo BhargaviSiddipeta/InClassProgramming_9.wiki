@@ -1,0 +1,44 @@
+Welcome to the InClassProgramming_9 wiki!
+
+## Goal is to create a document to insert into and search data from a new collection in Mlab account.
+
+## Implementation
+
+Create a Mlab account through https://mlab.com. Mlab is fully managed cloud database service that hosts MongoDB databases.
+After successful registeration, the newly created database looks like:
+
+12 pic
+
+Create a new user,set a password.
+
+
+create a new collection (demoase here)so that the document we insert is stored under this collection
+
+
+On mongoconnection.js change the URL of database accordingly.Follow this step on Insertdata.js and Searchdata.js as well.
+
+
+Also make changes to the database name and newly created collection wherever necessary.
+
+
+In Insertdata.js , add a new field mobile and its value to insert into the database
+14
+In Searchdata.js, write a method which searches for a mobile number and displays all the respective details.
+13
+
+
+To run the above application successfully, we must ensure that following modules are installed properly. Commands for the same are,
+
+
+
+
+
+Once done run both the insertdata.js and SearchData.js through node js command prompt.
+
+
+
+
+
+The inserted collection can also be seen on Mlab account as,
+
+
