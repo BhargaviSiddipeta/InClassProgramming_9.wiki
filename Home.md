@@ -66,3 +66,7 @@ After successful registeration, the newly created database looks like:
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/15.PNG)
+
+
+## Partner's wiki
+https://github.com/shruthipinnamwar/CS5551-ASE-ICP/wiki/ICP-9-Mongo-DB
