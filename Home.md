@@ -67,10 +67,12 @@ After successful registeration, the newly created database looks like:
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/16.PNG)
 
 
-![]((https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/17.PNG)
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/17.PNG)
 
 
-![]((https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/18.PNG)
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_9/blob/master/Documentation/18.PNG)
 
 
 
